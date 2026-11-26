@@ -1,6 +1,6 @@
 cask "openyoink" do
-  version "1.8.16"
-  sha256 "34508a2d0ee78ba675351d5b6a3e6c2f267bf720bfd1440b0e08d225465c1e1a"
+  version "1.9.0"
+  sha256 "edb6711bd92bd1878b47d590ba79a9f50bff0b9d66916b8747a895a3ca113255"
 
   url "https://github.com/MuQY1818/OpenYoink/releases/download/v#{version}/OpenYoink-#{version}.dmg"
   name "OpenYoink"
